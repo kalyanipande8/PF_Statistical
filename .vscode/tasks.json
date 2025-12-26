@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Analysis",
+			"type": "shell",
+			"command": "venv/bin/python",
+			"args": [
+				"-m",
+				"src.main",
+				"--input",
+				"data/sample.csv",
+				"--output",
+				"output.csv"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
